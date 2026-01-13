@@ -1,0 +1,1 @@
+This project is a basic recipe website that is meant to show what I have learned so far in HTML. It will not contain any CSS but I will revisit this later.
